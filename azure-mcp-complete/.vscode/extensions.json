@@ -1,0 +1,17 @@
+{
+  "recommendations": [
+    "ms-vscode.vscode-typescript-next",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "GitHub.copilot",
+    "GitHub.copilot-chat",
+    "ms-azure-tools.vscode-docker",
+    "ms-vscode.azure-account",
+    "ms-vscode.ms-azure-app-service",
+    "ms-vscode-remote.remote-containers",
+    "Gruntfuggly.todo-tree",
+    "eamodio.gitlens",
+    "jock.svg",
+    "ms-vscode-remote.remote-ssh"
+  ]
+}

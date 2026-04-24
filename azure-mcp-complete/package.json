@@ -1,0 +1,35 @@
+{
+  "name": "azure-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server para Azure",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/server.js"  
+},
+  "keywords": ["mcp", "azure", "claude", "devops"],
+  "author": "Rodrigo Gutierrez",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "@azure/identity": "latest",
+    "@azure/arm-compute": "latest",
+    "@azure/arm-appservice": "latest",
+    "@azure/arm-resources": "latest",
+    "@azure/arm-network": "latest",
+    "@azure/arm-storage": "latest",
+    "@azure/arm-sql": "latest",
+    "@azure/arm-keyvault": "latest",
+    "@azure/arm-containerservice": "latest",
+    "dotenv": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest",
+    "ts-node": "latest"
+  }
+}

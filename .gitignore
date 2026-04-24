@@ -1,0 +1,20 @@
+# Sensitive local config
+.mcp.json
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# Common secret/certificate files
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.kdbx
+
+# Local secret files
+secrets.*
+*.secrets.*
